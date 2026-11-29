@@ -14,27 +14,27 @@ $\color{red}{\text{Semester Folders}}$
 ```text
 Semester 1 Notes
 ```
-[Browse here](Notes/)
+[Check out the notes](Notes/)
 
 ```text
 Semester 1 Lab Work
 ```
-[Browse here](Labs/)
+[Check out the Lab Work](Labs/)
 
 ```text
 Semester 1 Papers
 ```
-[Browse here](Papers/)
+[Look for CIE 1, CIE 2 and End Sem Papers](Papers/)
 
 ```text
 Semester 1 Question Banks and Assessments
 ```
-[Browse here](Assessments/)
+[Look for all the assessments and question banks](Assessments/)
 
 ```text
 Semester 1 Resources and Textbooks
 ```
-[Browse here](Resources and Textbooks/)
+[Other Resources I found that are cool](Resources/)
 
 · · ─ ·✶· ─ · ·
 
