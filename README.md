@@ -11,7 +11,11 @@ Notes and information on each subject, labs Laboratory documentation, code and e
 
 $\color{red}{\text{Semester Folders}}$
 
-Semester 1 [Browse here](notes/semester-1/)
+Semester 1 Notes [Browse here](Notes/)
+Semester 1 Lab Work [Browse here](Labs/)
+Semester 1 Papers [Browse here](CIE - 1, CIE - 2, Sem End Papers/)
+Semester 1 Question Banks and Assessments [Browse here](QB's and Assessments/)
+Semester 1 Resources and Textbooks [Browse here](Resources and Textbooks/)
 
 · · ─ ·✶· ─ · ·
 
