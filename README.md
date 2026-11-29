@@ -24,12 +24,12 @@ Semester 1 Lab Work
 ```text
 Semester 1 Papers
 ```
-[Browse here](CIE - 1, CIE - 2, Sem End Papers/)
+[Browse here](Papers/)
 
 ```text
 Semester 1 Question Banks and Assessments
 ```
-[Browse here](QB's and Assessments/)
+[Browse here](Assessments/)
 
 ```text
 Semester 1 Resources and Textbooks
