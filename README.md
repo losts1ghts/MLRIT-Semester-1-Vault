@@ -7,12 +7,15 @@ $\color{red}{\text{What's in here?}}$
 
 Notes and information on each subject, labs Laboratory documentation, code and experimentation, along with references, question Banks Revision and exam resources, resources Books and other resources.
 
+· · ─ ·✶· ─ · ·
 
 $\color{red}{\text{Semester Folders}}$
 
 Semester 1 [Browse here](notes/semester-1/)
 
+· · ─ ·✶· ─ · ·
 
+```text
 MLRIT-Semester-1-Vault/
 ├── notes/
 │   ├── matrices-and-calculus/
@@ -27,6 +30,9 @@ MLRIT-Semester-1-Vault/
 │   └── programming-for-problem-solving-lab/
 ├── question-banks/
 └── resources/
+```
+
+· · ─ ·✶· ─ · ·
 
 $\color{red}{\text{Why?}}$
 
@@ -35,12 +41,15 @@ Whilst notes can be found on WhatsApp, Google Drive, in PDFs and in physical not
 This is my endeavour to consolidate and structure resources so that they may effectively be shared.
 Whilst by no means flawless, this will continue to develop.
 
+· · ─ ·✶· ─ · ·
+
 $\color{red}{\text{Contribute}}$
 
 Do you have improved notes? Have you spotted an error? Or is there something else that could be added?
 
 All such contributions are valued. Generally if it aids someone’s understanding then it should be here.
 
+· · ─ ·✶· ─ · ·
 
 $\color{red}{\text{Disclaimer}}$
 
@@ -50,6 +59,7 @@ Resources are to be used as an aid to education. Key information should always b
 
 For the next batch.
 
+· · ─ ·✶· ─ · ·
 
 
 MIT License
